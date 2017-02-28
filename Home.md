@@ -7,7 +7,7 @@ We try to support both.
 Support commercial servo drives:
 
 - Sanyo (SANMOTION R ADVANCED MODEL, RS2A01A0KA4 (Drive) / R2AA06020FXH00 (Motor))
-* Should be operate with DC, PDO overlapping enabled.
+** Should be operate with DC, PDO overlapping enabled.
 - Panasonic (MINAS A5 Series, MBDHT2510BD1 (Drive))
 * Mode of Operation (0x6060) initialization needed.
 - Yaskawa
